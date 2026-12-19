@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личная страница</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #0f1115;
+            color: #e4e6eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background-color: #181b21;
+            border: 1px solid #2a2f3a;
+            border-radius: 16px;
+            padding: 36px 28px;
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+        p {
+            font-size: 15px;
+            color: #9ca3af;
+            line-height: 1.5;
+            margin-bottom: 28px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn {
+            display: block;
+            padding: 12px 16px;
+            background-color: #232730;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 500;
+            border: 1px solid #323846;
+            transition: background-color 0.2s, border-color 0.2s;
+        }
+        .btn:hover {
+            background-color: #2d3340;
+            border-color: #4b5563;
+        }
+        .status {
+            margin-top: 24px;
+            font-size: 12px;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Привет, это мой сайт</h1>
+        <p>Коротко обо мне: делаю проекты, изучаю разработку и собираю полезные штуки здесь.</p>
+        
+        <div class="links">
+            <a href="https://t.me" class="btn" target="_blank">Telegram</a>
+            <a href="https://github.com" class="btn" target="_blank">GitHub</a>
+            <a href="mailto:hello@вашдомен.ru" class="btn">Написать на почту</a>
+        </div>
+
+        <div class="status">Сайт в разработке • 2026</div>
+    </div>
+</body>
+</html>
